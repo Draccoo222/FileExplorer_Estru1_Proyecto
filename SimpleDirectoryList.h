@@ -15,7 +15,7 @@ public:
         FileInfo info = {name, isPath};
         Node<FileInfo>* newNode = new Node<FileInfo>(info);
 
-        if(head != nullptr){
+        if(head == nullptr){
             head = newNode;
             return;
         }

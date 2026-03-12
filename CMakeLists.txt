@@ -24,7 +24,10 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         MANUAL_FINALIZATION
         ${PROJECT_SOURCES}
         Node.h
-        SimpleDirectoryList.h
+
+        texteditor.h texteditor.cpp texteditor.ui
+        filetree.h filetree.cpp
+        recursos.qrc
 
     )
 # Define target properties for Android with Qt 6 as:
